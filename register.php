@@ -1,0 +1,34 @@
+<h2>Register</h2>
+
+<form method="POST">
+
+Username <br>
+<input type="text" name="username" required minlength="3">
+
+<br><br>
+
+Email <br>
+<input type="email" name="email" required>
+
+<br><br>
+
+Password <br>
+<input type="password" name="password" required minlength="6">
+
+<br><br>
+
+Role <br>
+<select name="role">
+<option value="editor">Editor</option>
+<option value="admin">Admin</option>
+</select>
+
+<br><br>
+
+<button name="register">Register</button>
+
+</form>
+
+<br>
+
+<a href="login.php">Login Here</a>
